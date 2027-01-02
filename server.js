@@ -14,9 +14,8 @@ const allowedOrigins = [
   "http://localhost:5173",
   "http://localhost:5174",
   "http://localhost:5000",
-  "https://alumnitestpsgps.psginstitutions.in",
   "https://alumni.psgps.edu.in",
-  "https://www.alumni.psgcas.ac.in",
+  "https://www.alumni.psgcas.edu.in",
 ];
 
 app.use(
